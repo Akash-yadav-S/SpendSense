@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+  <section id="dashboard" class="page active">
+    <div class="grid">
+      <div class="card">
+        <h3>📊 Income vs Expense</h3>
+        <canvas id="chart1" height="160"></canvas>
+      </div>
+      <div class="card">
+        <h3>🗂 Expense by Category</h3>
+        <canvas id="chart2" height="160"></canvas>
+      </div>
+    </div>
+
+    <div class="card advice-card">
+      <div class="advice-head">
+        <h3>💡 Quick Advice</h3>
+        <button id="adviceBtn" class="btn small">Generate</button>
+      </div>
+      <p id="adviceText">Generate longer strategies in Insights.</p>
+    </div>
+  </section>
+{% endblock %}

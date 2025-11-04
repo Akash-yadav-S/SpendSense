@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+  <section id="settings" class="page active">
+    <div class="card">
+      <h3>⚙️ Settings</h3>
+      <div class="settings-row">
+        <label>Set Budget (₹)</label>
+        <input id="budgetInput" type="number" placeholder="Enter budget" />
+        <button id="saveBudget" class="btn small">Save</button>
+      </div>
+
+      <div class="settings-row" style="margin-top:12px;">
+        <label>Reset All Data</label>
+        <button id="resetBtn" class="btn danger">Reset</button>
+      </div>
+    </div>
+  </section>
+{% endblock %}

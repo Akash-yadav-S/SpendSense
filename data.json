@@ -1,0 +1,33 @@
+{
+    "budget": 5456.0,
+    "transactions": [
+        {
+            "id": "bc3bbbe1-811d-49b0-a55b-d4acec248461",
+            "type": "income",
+            "amount": 50000.0,
+            "note": "Freelancing",
+            "timestamp": "2025-11-04T08:07:49.968097"
+        },
+        {
+            "id": "54da6f59-9ddb-4b18-b5dc-454c34ccdab1",
+            "type": "expense",
+            "amount": 16000.0,
+            "note": "Rent",
+            "timestamp": "2025-11-04T08:56:22.117255"
+        },
+        {
+            "id": "21d9bbf9-960a-40d9-a1f4-f9c5dc9fc672",
+            "type": "expense",
+            "amount": 3000.0,
+            "note": "fuel",
+            "timestamp": "2025-11-04T08:57:16.761678"
+        },
+        {
+            "id": "a7ddc19e-8662-4dbe-a788-9eebbc28826e",
+            "type": "expense",
+            "amount": 1320.0,
+            "note": "groceries",
+            "timestamp": "2025-11-04T08:58:22.745115"
+        }
+    ]
+}

@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block content %}
+  <section id="transactions" class="page active">
+    <div class="card">
+      <h3>🧾 Transactions</h3>
+      <div class="toolbar">
+        <input id="searchInput" placeholder="Search category, note or type..." />
+        <select id="filterType">
+          <option value="all">All</option>
+          <option value="income">Income</option>
+          <option value="expense">Expense</option>
+        </select>
+      </div>
+
+      <ul id="transactionsList" class="transactions-list">
+        {% for t in transactions %}
+          <li class="tx-item {{ t.type }}" data-id="{{ t.id }}">
+            <div style="display:flex;align-items:center;gap:12px;">
+              <div class="badge {{ t.type }}">{{ t.type.upper() }}</div>
+              <div class="tx-note">{{ t.note }}</div>
+            </div>
+            <div style="display:flex;gap:12px;align-items:center;">
+              <div class="tx-amt">₹{{ t.amount }}</div>
+              <button class="btn small danger delete-btn" data-id="{{ t.id }}">Delete</button>
+            </div>
+          </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </section>
+{% endblock %}

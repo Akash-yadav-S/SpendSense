@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+  <section id="home" class="page active">
+    <div class="card">
+      <h2>Welcome back!</h2>
+      <p>SpendSense helps you track spending, get helpful insights, and build better habits.</p>
+      <div class="home-actions">
+        <a class="btn" href="{{ url_for('dashboard') }}">View Dashboard →</a>
+        <a class="btn ghost" href="{{ url_for('add_page') }}">Add Transaction</a>
+      </div>
+    </div>
+  </section>
+{% endblock %}

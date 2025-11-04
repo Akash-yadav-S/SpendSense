@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+  <section id="add" class="page active">
+    <div class="card">
+      <h3>➕ Add Transaction</h3>
+      <form id="addForm" class="form-inline" onsubmit="return false;">
+        <select id="typeInput">
+          <option value="income">Income</option>
+          <option value="expense">Expense</option>
+        </select>
+        <input id="amountInput" type="number" placeholder="Amount (₹)" required />
+        <input id="noteInput" type="text" placeholder="Category / Note (e.g., groceries)" required />
+        <button id="addBtn" class="btn">Add</button>
+      </form>
+    </div>
+  </section>
+{% endblock %}
